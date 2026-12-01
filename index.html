@@ -170,7 +170,7 @@
     <!-- Duas famílias: Poppins (títulos) + Inter (corpo/UI) -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
     <!-- style.css por último para vencer os padrões do Bootstrap -->
-    <link rel="stylesheet" type="text/css" href="style.css?v=29">
+    <link rel="stylesheet" type="text/css" href="style.css?v=32">
 
   </head>
   <body>
@@ -587,6 +587,72 @@
         </div>
       </section>
 
+      <!-- ===================== AVALIE SEU PERFIL (formulário) ===================== -->
+      <section class="secao-avaliar" id="avaliar">
+        <div class="avaliar-grid">
+          <div class="avaliar-intro">
+            <span class="eyebrow" data-i18n="eyebrow-avaliar">Seu próximo passo</span>
+            <h2 class="avaliar-titulo" data-i18n="avaliar-h">Avalie seu <span class="hl">perfil</span></h2>
+            <p class="avaliar-lede" data-i18n="avaliar-p">Um formulário curto que cai direto para a nossa equipe. Respondemos com uma leitura honesta do seu perfil e dos caminhos possíveis.</p>
+            <ul class="avaliar-bullets">
+              <li><i aria-hidden="true" class="fa-solid fa-check"></i> <span data-i18n="avaliar-b1">Perguntas específicas por esporte (UTR, posição, tempos…).</span></li>
+              <li><i aria-hidden="true" class="fa-solid fa-check"></i> <span data-i18n="avaliar-b2">Sem compromisso — uma conversa real sobre o seu caso.</span></li>
+              <li><i aria-hidden="true" class="fa-solid fa-check"></i> <span data-i18n="avaliar-b3">Resposta de quem conhece o seu esporte por dentro.</span></li>
+            </ul>
+          </div>
+
+          <div class="avaliar-card">
+            <form id="form-avaliar" novalidate>
+              <div class="campo">
+                <label for="av-nome" data-i18n="av-nome-l">Nome completo</label>
+                <input id="av-nome" name="nome" type="text" autocomplete="name" required>
+              </div>
+              <fieldset class="campo campo-trilha">
+                <legend data-i18n="av-trilha-l">Trilha de interesse</legend>
+                <div class="trilha-opts">
+                  <label><input type="radio" name="trilha" value="College" checked><span>College</span></label>
+                  <label><input type="radio" name="trilha" value="High School"><span>High School</span></label>
+                </div>
+              </fieldset>
+              <div class="campo">
+                <label for="av-esporte" data-i18n="av-esporte-l">Esporte</label>
+                <select id="av-esporte" name="esporte">
+                  <option value="" data-i18n="av-selecione">Selecione…</option>
+                  <option value="Tênis" data-i18n="av-esp-tenis">Tênis</option>
+                  <option value="Vôlei" data-i18n="av-esp-volei">Vôlei</option>
+                  <option value="Natação" data-i18n="av-esp-nat">Natação</option>
+                  <option value="Atletismo" data-i18n="av-esp-atl">Atletismo</option>
+                  <option value="Golfe" data-i18n="av-esp-golfe">Golfe</option>
+                  <option value="Esgrima" data-i18n="av-esp-esg">Esgrima</option>
+                  <option value="Outro" data-i18n="av-esp-outro">Outro</option>
+                </select>
+              </div>
+              <div class="campo" id="av-dyn-wrap" hidden>
+                <label id="av-dyn-label" for="av-dyn"></label>
+                <input id="av-dyn" name="detalhe" type="text">
+                <select id="av-dyn-sel" hidden aria-hidden="true" tabindex="-1"></select>
+              </div>
+              <div class="campo-2">
+                <div class="campo"><label for="av-idade" data-i18n="av-idade-l">Idade</label><input id="av-idade" name="idade" type="number" min="10" max="25" inputmode="numeric"></div>
+                <div class="campo"><label for="av-uf" data-i18n="av-uf-l">Estado (UF)</label><input id="av-uf" name="uf" type="text" maxlength="2" autocapitalize="characters"></div>
+              </div>
+              <div class="campo-2">
+                <div class="campo"><label for="av-wa" data-i18n="av-wa-l">WhatsApp</label><input id="av-wa" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel"></div>
+                <div class="campo"><label for="av-email" data-i18n="av-email-l">E-mail</label><input id="av-email" name="email" type="email" autocomplete="email"></div>
+              </div>
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+              <button class="btn btn-danger av-enviar" type="submit"><strong data-i18n="av-enviar">Enviar meu perfil</strong> <i aria-hidden="true" class="fa-solid fa-arrow-right"></i></button>
+            </form>
+            <div class="avaliar-ok" id="av-ok" hidden role="status" aria-live="polite">
+              <i aria-hidden="true" class="fa-solid fa-circle-check"></i>
+              <h3 data-i18n="av-ok-h">Recebemos o seu perfil!</h3>
+              <p data-i18n="av-ok-p">Enviado para a pessoa certa da nossa equipe. Em breve entramos em contato.</p>
+            </div>
+            <p class="avaliar-erro" id="av-erro" hidden role="alert" data-i18n="av-erro">Não foi possível enviar agora. Tente novamente ou fale com a gente no WhatsApp.</p>
+          </div>
+        </div>
+      </section>
+
       <!-- ===================== NOSSOS PARCEIROS (grade moderna de logos) ===================== -->
       <section class="secao-parceiros" id="parceiros">
         <div class="parceiros-head">
@@ -620,7 +686,7 @@
       </div>
     </footer>
 
-    <script src="i18n.js?v=32" defer></script>
-    <script src="script.js?v=24" defer></script>
+    <script src="i18n.js?v=34" defer></script>
+    <script src="script.js?v=26" defer></script>
   </body>
 </html>

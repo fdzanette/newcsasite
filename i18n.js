@@ -15,6 +15,33 @@
   var STORAGE_KEY = 'csa-lang';
 
   var EN = {
+    /* --- Avalie seu perfil (formulário) --- */
+    'eyebrow-avaliar': 'Your next step',
+    'avaliar-h': 'Assess your <span class="hl">profile</span>',
+    'avaliar-p': 'A short form that goes straight to our team. We reply with an honest read of your profile and the possible paths.',
+    'avaliar-b1': 'Sport-specific questions (UTR, position, times…).',
+    'avaliar-b2': 'No commitment — a real conversation about your case.',
+    'avaliar-b3': 'An answer from someone who knows your sport from the inside.',
+    'av-nome-l': 'Full name',
+    'av-trilha-l': 'Track of interest',
+    'av-esporte-l': 'Sport',
+    'av-selecione': 'Select…',
+    'av-esp-tenis': 'Tennis',
+    'av-esp-volei': 'Volleyball',
+    'av-esp-nat': 'Swimming',
+    'av-esp-atl': 'Track &amp; Field',
+    'av-esp-golfe': 'Golf',
+    'av-esp-esg': 'Fencing',
+    'av-esp-outro': 'Other',
+    'av-idade-l': 'Age',
+    'av-uf-l': 'State (UF)',
+    'av-wa-l': 'WhatsApp',
+    'av-email-l': 'E-mail',
+    'av-enviar': 'Send my profile',
+    'av-ok-h': 'We got your profile!',
+    'av-ok-p': 'Sent to the right person on our team. We will be in touch soon.',
+    'av-erro': 'We couldn’t send it right now. Please try again or reach us on WhatsApp.',
+
     /* --- Instagram (posts selecionados) --- */
     'eyebrow-instagram': 'Instagram',
     'instagram-h': 'Follow the day-to-day <span class="hl">@csauthority</span>',
