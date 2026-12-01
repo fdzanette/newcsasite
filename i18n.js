@@ -15,6 +15,12 @@
   var STORAGE_KEY = 'csa-lang';
 
   var EN = {
+    /* --- Instagram (posts selecionados) --- */
+    'eyebrow-instagram': 'Instagram',
+    'instagram-h': 'Follow the day-to-day <span class="hl">@csauthority</span>',
+    'instagram-seguir': 'Follow',
+    'instagram-nota': 'A selection of posts from our Instagram — tap to open on Instagram.',
+
     /* --- meta --- */
     'meta-title': 'College Sports Authority | Athletic Scholarships in the United States',
     'meta-desc': 'College Sports Authority guides student-athletes through the U.S. university admissions process and stays by their side throughout their college careers, opening doors to personal and professional growth.',

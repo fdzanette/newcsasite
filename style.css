@@ -1669,3 +1669,47 @@ p > strong {
 @media (max-width: 620px) {
   .depo-band { flex-direction: column; text-align: center; gap: 14px; }
 }
+
+/* ============================================================
+   INSTAGRAM (posts selecionados) — grade 3 col / 1 col no mobile
+   ============================================================ */
+.secao-instagram { max-width: var(--content-max); margin: 0 auto; }
+.instagram-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  gap: 18px; flex-wrap: wrap; margin-bottom: 26px;
+}
+.instagram-titulo {
+  font-family: var(--font-heading); font-weight: 700;
+  font-size: clamp(1.5rem, 3vw, 2.1rem); margin: 8px 0 0; color: var(--color-ink);
+}
+.btn-instagram {
+  display: inline-flex; align-items: center; gap: 9px;
+  background: transparent; border: 1.5px solid var(--color-border);
+  color: var(--color-ink); border-radius: 999px; padding: 11px 20px;
+  font-weight: 700; font-size: .95rem; text-decoration: none; line-height: 1;
+  transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+.btn-instagram:hover { background: rgba(255,255,255,.08); border-color: var(--color-ink); transform: translateY(-2px); }
+.ig-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.ig-tile {
+  position: relative; display: block; aspect-ratio: 4 / 5; min-width: 0;
+  border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--color-border);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.ig-tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.ig-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ig-tile::after {
+  content: ""; position: absolute; inset: 0;
+  background: rgba(9,21,49,0); transition: background var(--transition);
+}
+.ig-tile:hover::after { background: rgba(9,21,49,.22); }
+.ig-ic {
+  position: absolute; top: 11px; right: 11px; z-index: 2;
+  color: #fff; font-size: 20px;
+  filter: drop-shadow(0 1px 3px rgba(0,0,0,.6));
+}
+.instagram-nota { font-size: .85rem; color: var(--color-muted); font-style: italic; margin-top: 18px; }
+@media (max-width: 560px) {
+  .ig-grid { grid-template-columns: 1fr; max-width: 460px; margin-inline: auto; }
+}
