@@ -1709,9 +1709,10 @@ p > strong {
   color: #fff; font-size: 20px;
   filter: drop-shadow(0 1px 3px rgba(0,0,0,.6));
 }
-.instagram-nota { font-size: .85rem; color: var(--color-muted); font-style: italic; margin-top: 18px; }
+.instagram-nota { font-size: .85rem; color: var(--color-muted); font-style: italic; margin-top: 18px; text-align: justify; }
 @media (max-width: 560px) {
   .ig-grid { grid-template-columns: 1fr; max-width: min(80vw, 330px); margin-inline: auto; }
+  .instagram-nota { max-width: min(86vw, 360px); margin-inline: auto; }
 }
 
 /* ============================================================
