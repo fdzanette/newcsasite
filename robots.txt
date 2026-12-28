@@ -1,4 +1,52 @@
+# robots.txt — College Sports Authority (csauthority.com.br)
+# Política: permitir indexação de busca tradicional E rastreamento por IAs
+# (robôs de busca que geram citação/link e robôs de treino de modelos).
+
 User-agent: *
+Allow: /
+
+# ───────────── Robôs de IA de BUSCA (geram citação/link em respostas) ─────────────
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# ───────────── Robôs de IA de TREINO (liberados a pedido da CSA) ─────────────
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Bytespider
 Allow: /
 
 Sitemap: https://csauthority.com.br/sitemap.xml
