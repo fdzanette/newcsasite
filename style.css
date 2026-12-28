@@ -117,6 +117,15 @@ p > strong {
   transform: scale(1.04);
 }
 
+.cabecalho-menu-link {
+  color: #fff;
+  font-weight: 600;
+  font-size: .95rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+.cabecalho-menu-link:hover { color: var(--color-accent); }
 .cabecalho-links {
   display: flex;
   gap: 18px;

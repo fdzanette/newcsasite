@@ -15,6 +15,9 @@
   var STORAGE_KEY = 'csa-lang';
 
   var EN = {
+    /* --- Menu / navegação --- */
+    'menu-quem-somos': 'About us',
+
     /* --- Avalie seu perfil (formulário) --- */
     'eyebrow-avaliar': 'Your next step',
     'avaliar-h': 'Assess your <span class="hl">profile</span>',
